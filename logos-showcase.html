@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logo Showcase — Girish Bhambhani</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* ── Design Tokens ── */
+    :root {
+      --bg:           #09090A;
+      --bg-card:      #131312;
+      --text-primary: #EDE8DC;
+      --text-muted:   #504C46;
+      --gold:         #C8922A;
+      --gold-light:   #E4B54A;
+      --teal:         #1BAF83;
+      --border:       rgba(255,255,255,0.06);
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-heading: 'Syne', sans-serif;
+      --font-body:    'DM Sans', system-ui, sans-serif;
+      --font-mono:    'Space Mono', monospace;
+    }
+
+    /* ── Reset ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { font-size: 16px; }
+    body {
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      padding: 48px 32px 80px;
+    }
+
+    /* ── Page Header ── */
+    .page-header {
+      max-width: 900px;
+      margin: 0 auto 56px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .page-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+    .page-title {
+      font-family: var(--font-heading);
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+    .page-desc {
+      font-size: 14px;
+      color: #8A8478;
+      max-width: 480px;
+    }
+
+    /* ── Logo Section ── */
+    .logo-section {
+      max-width: 900px;
+      margin: 0 auto 60px;
+    }
+    .logo-section-label {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-section-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+    .logo-version-tag {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      color: var(--gold);
+      background: rgba(200,146,42,0.08);
+      border: 1px solid rgba(200,146,42,0.2);
+      border-radius: 3px;
+      padding: 2px 7px;
+      margin-left: 8px;
+    }
+
+    /* ── Panel Grid ── */
+    .panel-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    /* ── Individual Preview Panel ── */
+    .preview-panel {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 52px 40px 36px;
+      gap: 24px;
+      position: relative;
+      min-height: 200px;
+    }
+    .preview-panel.on-dark {
+      background: #09090A;
+      color: #EDE8DC;
+    }
+    .preview-panel.on-light {
+      background: #FAFAF8;
+      color: #1A1916;
+    }
+    .preview-panel.on-dark-alt {
+      background: #131312;
+      color: #EDE8DC;
+    }
+    .preview-panel.on-warm {
+      background: #F5F0E8;
+      color: #1A1916;
+    }
+
+    /* The SVG inherits `color` from the panel for currentColor */
+    .preview-panel svg {
+      width: auto;
+      max-width: 100%;
+    }
+
+    /* Logo 1 display size */
+    .logo-v1 { height: 52px; }
+    /* Logo 2 display size */
+    .logo-v2 { height: 76px; }
+
+    /* ── Panel Label ── */
+    .panel-bg-label {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      opacity: 0.4;
+      position: absolute;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      white-space: nowrap;
+    }
+    .on-dark .panel-bg-label,
+    .on-dark-alt .panel-bg-label { color: #EDE8DC; }
+    .on-light .panel-bg-label,
+    .on-warm .panel-bg-label   { color: #1A1916; }
+
+    /* ── Logo description ── */
+    .logo-desc {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .logo-desc-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 20px;
+    }
+    .desc-key {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 5px;
+    }
+    .desc-val {
+      font-size: 13px;
+      color: #8A8478;
+      line-height: 1.55;
+    }
+
+    /* ── Color Swatch Strip ── */
+    .swatch-strip {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      max-width: 900px;
+      margin: 0 auto 52px;
+    }
+    .swatch-strip-label {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      letter-spacing: 0.2em;
+      color: var(--text-muted);
+      margin-right: 4px;
+      white-space: nowrap;
+    }
+    .swatch {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .swatch-dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .swatch-name {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+    }
+    .swatch-divider {
+      width: 1px;
+      height: 14px;
+      background: var(--border);
+      margin: 0 4px;
+    }
+
+    /* ── Footer ── */
+    .showcase-footer {
+      max-width: 900px;
+      margin: 56px auto 0;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .footer-note {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      letter-spacing: 0.12em;
+      color: var(--text-muted);
+    }
+    .footer-dot {
+      width: 5px; height: 5px;
+      border-radius: 50%;
+      background: var(--gold);
+      opacity: 0.5;
+    }
+
+    @media (max-width: 600px) {
+      .panel-grid   { grid-template-columns: 1fr; }
+      .logo-desc    { grid-template-columns: 1fr; }
+      body          { padding: 32px 20px 60px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── Page Header ── -->
+<header class="page-header">
+  <p class="page-eyebrow">Design Review</p>
+  <h1 class="page-title">Logo Showcase — Girish Bhambhani</h1>
+  <p class="page-desc">Two logo options displayed on dark and light backgrounds for comparison. Uses the site's full design token set.</p>
+</header>
+
+<!-- ── Colour Reference ── -->
+<div class="swatch-strip">
+  <span class="swatch-strip-label">PALETTE</span>
+  <div class="swatch">
+    <div class="swatch-dot" style="background:#C8922A;"></div>
+    <span class="swatch-name">#C8922A Gold</span>
+  </div>
+  <div class="swatch-divider"></div>
+  <div class="swatch">
+    <div class="swatch-dot" style="background:#E4B54A;"></div>
+    <span class="swatch-name">#E4B54A Gold Light</span>
+  </div>
+  <div class="swatch-divider"></div>
+  <div class="swatch">
+    <div class="swatch-dot" style="background:#EDE8DC; border:1px solid rgba(255,255,255,0.12);"></div>
+    <span class="swatch-name">#EDE8DC Cream</span>
+  </div>
+  <div class="swatch-divider"></div>
+  <div class="swatch">
+    <div class="swatch-dot" style="background:#09090A; border:1px solid rgba(255,255,255,0.12);"></div>
+    <span class="swatch-name">#09090A Near-Black</span>
+  </div>
+  <div class="swatch-divider"></div>
+  <div class="swatch">
+    <div class="swatch-dot" style="background:#1BAF83;"></div>
+    <span class="swatch-name">#1BAF83 Teal</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════
+     LOGO 1 — Mark + Wordmark
+═══════════════════════════════════════════ -->
+<section class="logo-section">
+  <p class="logo-section-label">
+    Logo Option 1 — Mark + Wordmark
+    <span class="logo-version-tag">V1</span>
+  </p>
+
+  <div class="panel-grid">
+
+    <!-- Dark background (site default) -->
+    <div class="preview-panel on-dark">
+      <svg class="logo-v1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 62" role="img" aria-label="Girish Bhambhani">
+        <defs><style>.gb-wm{font-family:'Syne','Arial Black',Arial,sans-serif;font-weight:800;}.gb-tl{font-family:'Space Mono','Courier New',monospace;}</style></defs>
+        <path d="M31 4 L58 31 L31 58 L4 31 Z" stroke="#C8922A" stroke-width="1.2" fill="none" stroke-linejoin="miter"/>
+        <path d="M31 15 L47 31 L31 47 L15 31 Z" stroke="#C8922A" stroke-width="0.7" fill="rgba(200,146,42,0.10)" stroke-linejoin="miter"/>
+        <path d="M31 23 L39 31 L31 39 L23 31 Z" fill="#C8922A" stroke-linejoin="miter"/>
+        <circle cx="31" cy="31" r="1.8" fill="#E4B54A"/>
+        <text x="68" y="28" class="gb-wm" font-size="16" letter-spacing="0.18em" fill="currentColor">GIRISH BHAMBHANI</text>
+        <text x="69" y="47" class="gb-tl" font-size="8" letter-spacing="0.22em" fill="#C8922A">ADVISORY  ·  EV ECOSYSTEM</text>
+        <line x1="68" y1="53" x2="192" y2="53" stroke="#C8922A" stroke-width="0.5" opacity="0.45"/>
+      </svg>
+      <span class="panel-bg-label">Dark  ·  #09090A</span>
+    </div>
+
+    <!-- Light background -->
+    <div class="preview-panel on-light">
+      <svg class="logo-v1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 62" role="img" aria-label="Girish Bhambhani">
+        <defs><style>.gb-wm-l{font-family:'Syne','Arial Black',Arial,sans-serif;font-weight:800;}.gb-tl-l{font-family:'Space Mono','Courier New',monospace;}</style></defs>
+        <path d="M31 4 L58 31 L31 58 L4 31 Z" stroke="#C8922A" stroke-width="1.2" fill="none" stroke-linejoin="miter"/>
+        <path d="M31 15 L47 31 L31 47 L15 31 Z" stroke="#C8922A" stroke-width="0.7" fill="rgba(200,146,42,0.10)" stroke-linejoin="miter"/>
+        <path d="M31 23 L39 31 L31 39 L23 31 Z" fill="#C8922A" stroke-linejoin="miter"/>
+        <circle cx="31" cy="31" r="1.8" fill="#E4B54A"/>
+        <text x="68" y="28" class="gb-wm-l" font-size="16" letter-spacing="0.18em" fill="currentColor">GIRISH BHAMBHANI</text>
+        <text x="69" y="47" class="gb-tl-l" font-size="8" letter-spacing="0.22em" fill="#C8922A">ADVISORY  ·  EV ECOSYSTEM</text>
+        <line x1="68" y1="53" x2="192" y2="53" stroke="#C8922A" stroke-width="0.5" opacity="0.45"/>
+      </svg>
+      <span class="panel-bg-label">Light  ·  #FAFAF8</span>
+    </div>
+
+    <!-- Charcoal surface variant -->
+    <div class="preview-panel on-dark-alt">
+      <svg class="logo-v1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 62" role="img" aria-label="Girish Bhambhani">
+        <defs><style>.gb-wm-c{font-family:'Syne','Arial Black',Arial,sans-serif;font-weight:800;}.gb-tl-c{font-family:'Space Mono','Courier New',monospace;}</style></defs>
+        <path d="M31 4 L58 31 L31 58 L4 31 Z" stroke="#C8922A" stroke-width="1.2" fill="none" stroke-linejoin="miter"/>
+        <path d="M31 15 L47 31 L31 47 L15 31 Z" stroke="#C8922A" stroke-width="0.7" fill="rgba(200,146,42,0.10)" stroke-linejoin="miter"/>
+        <path d="M31 23 L39 31 L31 39 L23 31 Z" fill="#C8922A" stroke-linejoin="miter"/>
+        <circle cx="31" cy="31" r="1.8" fill="#E4B54A"/>
+        <text x="68" y="28" class="gb-wm-c" font-size="16" letter-spacing="0.18em" fill="currentColor">GIRISH BHAMBHANI</text>
+        <text x="69" y="47" class="gb-tl-c" font-size="8" letter-spacing="0.22em" fill="#C8922A">ADVISORY  ·  EV ECOSYSTEM</text>
+        <line x1="68" y1="53" x2="192" y2="53" stroke="#C8922A" stroke-width="0.5" opacity="0.45"/>
+      </svg>
+      <span class="panel-bg-label">Card  ·  #131312</span>
+    </div>
+
+    <!-- Warm parchment variant -->
+    <div class="preview-panel on-warm">
+      <svg class="logo-v1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 62" role="img" aria-label="Girish Bhambhani">
+        <defs><style>.gb-wm-w{font-family:'Syne','Arial Black',Arial,sans-serif;font-weight:800;}.gb-tl-w{font-family:'Space Mono','Courier New',monospace;}</style></defs>
+        <path d="M31 4 L58 31 L31 58 L4 31 Z" stroke="#C8922A" stroke-width="1.2" fill="none" stroke-linejoin="miter"/>
+        <path d="M31 15 L47 31 L31 47 L15 31 Z" stroke="#C8922A" stroke-width="0.7" fill="rgba(200,146,42,0.10)" stroke-linejoin="miter"/>
+        <path d="M31 23 L39 31 L31 39 L23 31 Z" fill="#C8922A" stroke-linejoin="miter"/>
+        <circle cx="31" cy="31" r="1.8" fill="#E4B54A"/>
+        <text x="68" y="28" class="gb-wm-w" font-size="16" letter-spacing="0.18em" fill="currentColor">GIRISH BHAMBHANI</text>
+        <text x="69" y="47" class="gb-tl-w" font-size="8" letter-spacing="0.22em" fill="#C8922A">ADVISORY  ·  EV ECOSYSTEM</text>
+        <line x1="68" y1="53" x2="192" y2="53" stroke="#C8922A" stroke-width="0.5" opacity="0.45"/>
+      </svg>
+      <span class="panel-bg-label">Warm  ·  #F5F0E8</span>
+    </div>
+
+  </div><!-- /panel-grid -->
+
+  <div class="logo-desc">
+    <div class="logo-desc-item">
+      <p class="desc-key">Concept</p>
+      <p class="desc-val">Triple concentric diamond mark — references battery cells (BMS) & sacred geometry from the hero section. Three-layer depth: precision engineering made visible.</p>
+    </div>
+    <div class="logo-desc-item">
+      <p class="desc-key">Typography</p>
+      <p class="desc-val">Syne 800 wordmark in wide caps. Space Mono tagline in gold. Mark is pure SVG — no font required. Scales cleanly from 24px to 300px+.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     LOGO 2 — Typographic
+═══════════════════════════════════════════ -->
+<section class="logo-section">
+  <p class="logo-section-label">
+    Logo Option 2 — Typographic
+    <span class="logo-version-tag">V2</span>
+  </p>
+
+  <div class="panel-grid">
+
+    <!-- Dark -->
+    <div class="preview-panel on-dark">
+      <svg class="logo-v2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 100" role="img" aria-label="Girish Bhambhani">
+        <defs><style>.gb2-d{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-weight:400;font-style:italic;}.gb2-s{font-family:'Syne','Arial Black',Arial,sans-serif;font-weight:800;}.gb2-m{font-family:'Space Mono','Courier New',monospace;}</style></defs>
+        <text x="140" y="52" text-anchor="middle" class="gb2-d" font-size="54" letter-spacing="0.08em" fill="currentColor">GIRISH</text>
+        <line x1="28" y1="59" x2="252" y2="59" stroke="#C8922A" stroke-width="0.75"/>
+        <text x="140" y="77" text-anchor="middle" class="gb2-s" font-size="17" letter-spacing="0.52em" fill="currentColor">BHAMBHANI</text>
+        <text x="140" y="93" text-anchor="middle" class="gb2-m" font-size="7.5" letter-spacing="0.18em" fill="#C8922A">CBO  ·  ADVISORY  ·  EV ECOSYSTEM</text>
+      </svg>
+      <span class="panel-bg-label">Dark  ·  #09090A</span>
+    </div>
+
+    <!-- Light -->
+    <div class="preview-panel on-light">
+      <svg class="logo-v2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 100" role="img" aria-label="Girish Bhambhani">
+        <defs><style>.gb2-d2{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-weight:400;font-style:italic;}.gb2-s2{font-family:'Syne','Arial Black',Arial,sans-serif;font-weight:800;}.gb2-m2{font-family:'Space Mono','Courier New',monospace;}</style></defs>
+        <text x="140" y="52" text-anchor="middle" class="gb2-d2" font-size="54" letter-spacing="0.08em" fill="currentColor">GIRISH</text>
+        <line x1="28" y1="59" x2="252" y2="59" stroke="#C8922A" stroke-width="0.75"/>
+        <text x="140" y="77" text-anchor="middle" class="gb2-s2" font-size="17" letter-spacing="0.52em" fill="currentColor">BHAMBHANI</text>
+        <text x="140" y="93" text-anchor="middle" class="gb2-m2" font-size="7.5" letter-spacing="0.18em" fill="#C8922A">CBO  ·  ADVISORY  ·  EV ECOSYSTEM</text>
+      </svg>
+      <span class="panel-bg-label">Light  ·  #FAFAF8</span>
+    </div>
+
+    <!-- Charcoal -->
+    <div class="preview-panel on-dark-alt">
+      <svg class="logo-v2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 100" role="img" aria-label="Girish Bhambhani">
+        <defs><style>.gb2-d3{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-weight:400;font-style:italic;}.gb2-s3{font-family:'Syne','Arial Black',Arial,sans-serif;font-weight:800;}.gb2-m3{font-family:'Space Mono','Courier New',monospace;}</style></defs>
+        <text x="140" y="52" text-anchor="middle" class="gb2-d3" font-size="54" letter-spacing="0.08em" fill="currentColor">GIRISH</text>
+        <line x1="28" y1="59" x2="252" y2="59" stroke="#C8922A" stroke-width="0.75"/>
+        <text x="140" y="77" text-anchor="middle" class="gb2-s3" font-size="17" letter-spacing="0.52em" fill="currentColor">BHAMBHANI</text>
+        <text x="140" y="93" text-anchor="middle" class="gb2-m3" font-size="7.5" letter-spacing="0.18em" fill="#C8922A">CBO  ·  ADVISORY  ·  EV ECOSYSTEM</text>
+      </svg>
+      <span class="panel-bg-label">Card  ·  #131312</span>
+    </div>
+
+    <!-- Warm -->
+    <div class="preview-panel on-warm">
+      <svg class="logo-v2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 100" role="img" aria-label="Girish Bhambhani">
+        <defs><style>.gb2-d4{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-weight:400;font-style:italic;}.gb2-s4{font-family:'Syne','Arial Black',Arial,sans-serif;font-weight:800;}.gb2-m4{font-family:'Space Mono','Courier New',monospace;}</style></defs>
+        <text x="140" y="52" text-anchor="middle" class="gb2-d4" font-size="54" letter-spacing="0.08em" fill="currentColor">GIRISH</text>
+        <line x1="28" y1="59" x2="252" y2="59" stroke="#C8922A" stroke-width="0.75"/>
+        <text x="140" y="77" text-anchor="middle" class="gb2-s4" font-size="17" letter-spacing="0.52em" fill="currentColor">BHAMBHANI</text>
+        <text x="140" y="93" text-anchor="middle" class="gb2-m4" font-size="7.5" letter-spacing="0.18em" fill="#C8922A">CBO  ·  ADVISORY  ·  EV ECOSYSTEM</text>
+      </svg>
+      <span class="panel-bg-label">Warm  ·  #F5F0E8</span>
+    </div>
+
+  </div><!-- /panel-grid -->
+
+  <div class="logo-desc">
+    <div class="logo-desc-item">
+      <p class="desc-key">Concept</p>
+      <p class="desc-val">Editorial two-tier layout — italic serif first name (Cormorant Garamond) contrasts with geometric sans surname (Syne 800). A thin gold rule divides them, acting as a signature underline.</p>
+    </div>
+    <div class="logo-desc-item">
+      <p class="desc-key">Typography</p>
+      <p class="desc-val">Cormorant Garamond 400 italic for GIRISH — warm, personal, distinguished. Syne 800 for BHAMBHANI — bold, structured, modern. The contrast in weight & style is the design.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     USAGE GUIDANCE
+═══════════════════════════════════════════ -->
+<section style="max-width:900px;margin:0 auto 60px;">
+  <p class="logo-section-label">Usage Notes</p>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2px;border-radius:10px;overflow:hidden;border:1px solid var(--border);">
+    <div style="background:var(--bg-card);padding:20px 22px;">
+      <p class="desc-key">Use V1 When</p>
+      <p class="desc-val" style="font-size:12.5px;">You need a recognisable icon mark — nav bar, favicon, app icon, social profile, email signature. The diamond is a standalone brand asset.</p>
+    </div>
+    <div style="background:var(--bg-card);padding:20px 22px;">
+      <p class="desc-key">Use V2 When</p>
+      <p class="desc-val" style="font-size:12.5px;">The context is editorial, formal, or high-prestige — proposals, presentations, letterheads, printed collateral. The serif-sans contrast signals authority.</p>
+    </div>
+    <div style="background:var(--bg-card);padding:20px 22px;">
+      <p class="desc-key">Minimum Size</p>
+      <p class="desc-val" style="font-size:12.5px;">V1: 120px wide minimum (tagline legible). V2: 180px wide minimum. Both scale cleanly to billboard size. Do not distort aspect ratio.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── Footer ── -->
+<footer class="showcase-footer">
+  <span class="footer-note">GIRISH BHAMBHANI  ·  PERSONAL BRAND  ·  2026</span>
+  <div class="footer-dot"></div>
+  <span class="footer-note">LOGO SHOWCASE  ·  V1 + V2</span>
+</footer>
+
+</body>
+</html>

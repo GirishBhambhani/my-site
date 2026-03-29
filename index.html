@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Girish Bhambhani — CBO, Vecmocon Technologies</title>
+  <meta name="description" content="Advisory grounded in execution. EV partnerships that move at market speed. Technology built for India's most demanding roads.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ── Navigation ─────────────────────────────────────── -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">GB</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#offerings">Offerings</a></li>
+      <li><a href="#why">Why Me</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-outline nav-cta">Book a Call</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ── Mobile Menu ─────────────────────────────────────── -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#about"     onclick="closeMobileMenu()">About</a></li>
+    <li><a href="#offerings" onclick="closeMobileMenu()">Offerings</a></li>
+    <li><a href="#why"       onclick="closeMobileMenu()">Why Me</a></li>
+    <li><a href="#contact"   onclick="closeMobileMenu()">Contact</a></li>
+    <li><a href="#contact" class="btn btn-primary" onclick="closeMobileMenu()">Book a Call</a></li>
+  </ul>
+</div>
+
+<!-- ── Hero ───────────────────────────────────────────── -->
+<header id="hero">
+
+  <!-- Sacred Geometry / Mandala -->
+  <div class="sacred-geometry" aria-hidden="true">
+    <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" class="mandala-svg">
+      <!-- Outer rings -->
+      <circle cx="300" cy="300" r="292" stroke="rgba(200,146,42,0.05)" fill="none" stroke-width="0.6"/>
+      <circle cx="300" cy="300" r="260" stroke="rgba(200,146,42,0.07)" fill="none" stroke-width="0.5"/>
+      <circle cx="300" cy="300" r="228" stroke="rgba(200,146,42,0.09)" fill="none" stroke-width="0.5"/>
+      <circle cx="300" cy="300" r="196" stroke="rgba(200,146,42,0.08)" fill="none" stroke-width="0.5"/>
+      <circle cx="300" cy="300" r="164" stroke="rgba(200,146,42,0.1)"  fill="none" stroke-width="0.5"/>
+      <circle cx="300" cy="300" r="132" stroke="rgba(200,146,42,0.11)" fill="none" stroke-width="0.5"/>
+      <circle cx="300" cy="300" r="100" stroke="rgba(200,146,42,0.13)" fill="none" stroke-width="0.5"/>
+      <circle cx="300" cy="300" r="68"  stroke="rgba(200,146,42,0.16)" fill="none" stroke-width="0.8"/>
+      <circle cx="300" cy="300" r="36"  stroke="rgba(200,146,42,0.22)" fill="none" stroke-width="1"/>
+
+      <!-- Upward triangle -->
+      <polygon points="300,52 531,452 69,452"
+        stroke="rgba(200,146,42,0.06)" fill="none" stroke-width="0.6"/>
+      <!-- Downward triangle -->
+      <polygon points="300,548 69,148 531,148"
+        stroke="rgba(200,146,42,0.06)" fill="none" stroke-width="0.6"/>
+
+      <!-- Inner hexagons -->
+      <polygon points="300,164 381,212 381,308 300,356 219,308 219,212"
+        stroke="rgba(200,146,42,0.08)" fill="none" stroke-width="0.5"/>
+      <polygon points="300,196 365,232 365,304 300,340 235,304 235,232"
+        stroke="rgba(200,146,42,0.1)" fill="none" stroke-width="0.5"/>
+
+      <!-- Cardinal lines -->
+      <line x1="300" y1="8"   x2="300" y2="592" stroke="rgba(200,146,42,0.04)" stroke-width="0.4"/>
+      <line x1="8"   y1="300" x2="592" y2="300" stroke="rgba(200,146,42,0.04)" stroke-width="0.4"/>
+      <!-- Diagonal lines -->
+      <line x1="88"  y1="88"  x2="512" y2="512" stroke="rgba(200,146,42,0.03)" stroke-width="0.4"/>
+      <line x1="512" y1="88"  x2="88"  y2="512" stroke="rgba(200,146,42,0.03)" stroke-width="0.4"/>
+      <!-- 45-degree intercardinal -->
+      <line x1="8"   y1="160" x2="440" y2="592" stroke="rgba(200,146,42,0.025)" stroke-width="0.3"/>
+      <line x1="160" y1="8"   x2="592" y2="440" stroke="rgba(200,146,42,0.025)" stroke-width="0.3"/>
+
+      <!-- Cardinal dot markers -->
+      <circle cx="300" cy="8"   r="2.5" fill="rgba(200,146,42,0.35)"/>
+      <circle cx="300" cy="592" r="2.5" fill="rgba(200,146,42,0.35)"/>
+      <circle cx="8"   cy="300" r="2.5" fill="rgba(200,146,42,0.35)"/>
+      <circle cx="592" cy="300" r="2.5" fill="rgba(200,146,42,0.35)"/>
+      <!-- Hexagram vertices -->
+      <circle cx="300" cy="52"  r="2" fill="rgba(200,146,42,0.2)"/>
+      <circle cx="531" cy="452" r="2" fill="rgba(200,146,42,0.2)"/>
+      <circle cx="69"  cy="452" r="2" fill="rgba(200,146,42,0.2)"/>
+      <circle cx="300" cy="548" r="2" fill="rgba(200,146,42,0.2)"/>
+      <circle cx="69"  cy="148" r="2" fill="rgba(200,146,42,0.2)"/>
+      <circle cx="531" cy="148" r="2" fill="rgba(200,146,42,0.2)"/>
+      <!-- Center -->
+      <circle cx="300" cy="300" r="5" fill="rgba(200,146,42,0.4)"/>
+      <circle cx="300" cy="300" r="2" fill="rgba(200,146,42,0.9)"/>
+    </svg>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-label fade-up delay-0">
+      <svg xmlns="http://www.w3.org/2000/svg"
+           viewBox="0 0 280 100"
+           class="hero-logo-svg"
+           role="img"
+           aria-label="Girish Bhambhani — CBO, Advisory, EV Ecosystem">
+        <title>Girish Bhambhani</title>
+        <style>
+          .hl-display { font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif; font-weight: 400; font-style: italic; }
+          .hl-sans    { font-family: 'Syne', 'Arial Black', Arial, sans-serif; font-weight: 800; }
+          .hl-mono    { font-family: 'Space Mono', 'Courier New', monospace; }
+        </style>
+        <!-- First name — Cormorant Garamond italic, inherits cream from hero -->
+        <text x="140" y="52" text-anchor="middle"
+              class="hl-display" font-size="54" letter-spacing="0.08em"
+              fill="var(--text-primary, #EDE8DC)">GIRISH</text>
+        <!-- Signature gold rule -->
+        <line x1="28" y1="59" x2="252" y2="59"
+              stroke="#C8922A" stroke-width="0.75"/>
+        <!-- Surname — Syne 800, crisp and bold -->
+        <text x="140" y="77" text-anchor="middle"
+              class="hl-sans" font-size="17" letter-spacing="0.52em"
+              fill="var(--text-primary, #EDE8DC)">BHAMBHANI</text>
+        <!-- Tagline — Space Mono, gold accent -->
+        <text x="140" y="93" text-anchor="middle"
+              class="hl-mono" font-size="7.5" letter-spacing="0.18em"
+              fill="#C8922A">CBO  ·  ADVISORY  ·  EV ECOSYSTEM</text>
+      </svg>
+    </div>
+
+    <h1 class="hero-headline fade-up delay-1">
+      Twenty years ago,<br>
+      <em>I was selling books</em><br>
+      door to door.
+    </h1>
+
+    <p class="hero-pivot fade-up delay-2">
+      Today, I help build the intelligence layer<br>of India's EV future.
+    </p>
+
+    <p class="hero-sub fade-up delay-3">
+      Advisory grounded in execution. EV partnerships that move at market speed.<br>
+      Technology built for India's most demanding roads.
+    </p>
+
+    <div class="hero-ctas fade-up delay-4">
+      <a href="#offerings" class="btn btn-primary">Explore Collaboration</a>
+      <a href="#contact"   class="btn btn-outline">Book an Advisory Call</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-indicator" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+
+</header>
+
+<!-- ── About ───────────────────────────────────────────── -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-text reveal">
+        <div class="section-label">The Journey</div>
+        <h2 class="section-heading">What 20 Years<br>Buys You</h2>
+        <div class="about-body">
+          <p>I didn't start in boardrooms. I started with a bag of books and a commission structure that taught me more about human motivation than any MBA lecture.</p>
+          <p>Then came IBS. Then PCS Technology. Then Bosch — 15 years of building, restructuring, and growing across automotive, energy, and strategy. I managed a large-scale B2B account with 45% growth in three and a half years. I closed two M&A transactions. I helped start two new businesses from scratch. I spent a year at Bosch Group HQ in Stuttgart, sitting inside corporate strategy and watching how $80B companies make decisions.</p>
+          <p>And then I made a decision of my own.</p>
+          <p>I joined Vecmocon — an IIT Delhi incubated deep tech startup — because I believed India's EV ecosystem needed people who understood both the boardroom and the boiler room. People who'd sold things, broken things, fixed things, and had the scar tissue to prove it.</p>
+          <p class="about-kicker">That's what I bring. Not a framework. Not a slide deck. A point of view earned over two decades.</p>
+        </div>
+      </div>
+
+      <div class="about-stats reveal delay-1">
+        <div class="stat-card">
+          <div class="stat-number" data-count="20">0</div>
+          <div class="stat-label">Years of execution</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-count="15">0</div>
+          <div class="stat-label">Years at Bosch</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-count="2">0</div>
+          <div class="stat-label">M&amp;A transactions closed</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-count="5">0</div>
+          <div class="stat-label">Institutional investors backing Vecmocon</div>
+        </div>
+        <div class="investor-strip">
+          <div class="investor-label">Backed by</div>
+          <div class="investor-names">Tiger Global &nbsp;·&nbsp; Blume VC &nbsp;·&nbsp; BII &nbsp;·&nbsp; Ecosystem Integrity Fund &nbsp;·&nbsp; Aavishkaar</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Offerings ───────────────────────────────────────── -->
+<section id="offerings" class="section section-dark">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label">Three Ways to Work Together</div>
+      <h2 class="section-heading">What I Offer</h2>
+    </div>
+
+    <div class="offerings-grid">
+
+      <!-- Advisory -->
+      <div class="offering-card reveal delay-0">
+        <div class="offering-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <circle cx="12" cy="8" r="4"/><path d="M4 20c0-4.418 3.582-8 8-8s8 3.582 8 8"/>
+          </svg>
+        </div>
+        <div class="offering-tag">Advisory &amp; Mentorship</div>
+        <h3 class="offering-title">Get a thinking partner who has been where you're going.</h3>
+        <ul class="offering-list">
+          <li>Go-to-market strategy for B2B &amp; deep tech — built around your actual situation</li>
+          <li>AOP &amp; OKR design that cross-functional teams will actually execute</li>
+          <li>M&amp;A perspective from someone who built the pipeline and closed the deal</li>
+          <li>Honest input on organizational bottlenecks — resolved permanently</li>
+          <li>Network built across 20 years in automotive, energy &amp; EV</li>
+        </ul>
+        <div class="offering-audience">For: Startup founders, CXOs, corporate leaders in transition</div>
+        <a href="#contact" class="offering-cta">Let's Huddle →</a>
+      </div>
+
+      <!-- EV/ESS Collaboration — featured -->
+      <div class="offering-card offering-card--featured reveal delay-1">
+        <div class="offering-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+          </svg>
+        </div>
+        <div class="offering-tag">EV &amp; ESS Collaboration</div>
+        <h3 class="offering-title">Move faster in India's EV market with someone already inside it.</h3>
+        <ul class="offering-list">
+          <li>Direct access to India's OEM &amp; Tier 1 supplier network</li>
+          <li>Technology partnership structuring — BMS, chargers, VIM, telematics</li>
+          <li>Market entry strategy for global OEMs entering India</li>
+          <li>Joint venture scoping &amp; partnership framework design</li>
+          <li>Live intelligence on where the Indian EV ecosystem is heading</li>
+        </ul>
+        <div class="offering-audience">For: Global OEMs, Tier 1 suppliers, investors, EV/ESS companies</div>
+        <a href="#contact" class="offering-cta">Explore Partnership →</a>
+      </div>
+
+      <!-- Vecmocon Products -->
+      <div class="offering-card reveal delay-2">
+        <div class="offering-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+            <line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/>
+          </svg>
+        </div>
+        <div class="offering-tag">Vecmocon Products</div>
+        <h3 class="offering-title">The complete EV technology stack. Proven on India's roads.</h3>
+        <ul class="offering-list">
+          <li><strong>BMS</strong> — Battery Management Systems (automotive EV + stationary)</li>
+          <li><strong>Chargers</strong> — EV charging solutions</li>
+          <li><strong>VIM</strong> — Vehicle Intelligence Module + OTA</li>
+          <li><strong>Telematics</strong> — Fleet &amp; vehicle data platform</li>
+          <li><strong>VCU</strong> — Vehicle Control Unit</li>
+          <li><strong>Power Electronics</strong> — Integrated power management</li>
+        </ul>
+        <div class="offering-audience">For: EV manufacturers, ESS integrators, OEMs, Tier 1 suppliers</div>
+        <a href="#contact" class="offering-cta">Request Product Brief →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Why Me ──────────────────────────────────────────── -->
+<section id="why" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label">The Credential</div>
+      <h2 class="section-heading">Three Things Hard to<br>Find in One Room</h2>
+    </div>
+    <div class="why-grid">
+
+      <div class="why-item reveal delay-0">
+        <div class="why-number">01</div>
+        <h3 class="why-title">The double track record</h3>
+        <p class="why-body">Fifteen years of structured execution inside Bosch. Three years of startup execution inside Vecmocon — backed by Tiger Global, Blume VC, British International Investment, Ecosystem Integrity Fund &amp; Aavishkaar. Most advisors bring one world. The combination of large-scale B2B discipline and early-stage agility is what makes the input genuinely useful — not just directionally correct.</p>
+      </div>
+
+      <div class="why-item reveal delay-1">
+        <div class="why-number">02</div>
+        <h3 class="why-title">Inside the ecosystem, not outside it</h3>
+        <p class="why-body">This isn't secondhand EV knowledge. I'm not advising on EV from the sidelines — I'm building inside it. Managing OEM relationships, tracking technology roadmaps, navigating India's EV market in real time. What I share with you is live intelligence. Current, specific, actionable.</p>
+      </div>
+
+      <div class="why-item reveal delay-2">
+        <div class="why-number">03</div>
+        <h3 class="why-title">Bias toward closure</h3>
+        <p class="why-body">I don't patch things. I resolve them permanently. Whether it's a partnership, a deal, or a strategic decision — the operating principle is the same: complete it, don't just continue it. That orientation shows up in every engagement.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Testimonials ────────────────────────────────────── -->
+<section id="testimonials" class="section section-dark">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label">What Others Say</div>
+      <h2 class="section-heading">In Their Words</h2>
+    </div>
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card reveal delay-0">
+        <span class="testimonial-quote">"</span>
+        <p class="testimonial-text">Quote on business outcome — deal closed, strategy shifted, growth unlocked.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-name">Name, Founder / CXO</div>
+          <div class="testimonial-company">Company</div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal delay-1">
+        <span class="testimonial-quote">"</span>
+        <p class="testimonial-text">Quote on EV ecosystem access, partnership quality, speed to market.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-name">Name, Role</div>
+          <div class="testimonial-company">OEM or Tier 1 Company</div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal delay-2">
+        <span class="testimonial-quote">"</span>
+        <p class="testimonial-text">Quote on Vecmocon product reliability, technical depth, OEM-grade quality.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-name">Name, Role</div>
+          <div class="testimonial-company">Company</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ─────────────────────────────────────────── -->
+<section id="contact" class="section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <div class="contact-left reveal">
+        <div class="section-label">Get in Touch</div>
+        <h2 class="section-heading">Start a<br>Conversation</h2>
+        <p class="contact-body">I don't do long intake forms. Tell me what you're working on — one paragraph is enough.</p>
+        <p class="contact-body">If it's a fit, I'll respond directly. If it's not, I'll say so and point you somewhere useful.</p>
+        <p class="contact-body contact-kicker">Either way — no wasted time.</p>
+        <div class="contact-direct">
+          <a href="mailto:girish@vecmocon.com" class="contact-link">girish@vecmocon.com</a>
+          <a href="https://linkedin.com/in/girishbhambhani" target="_blank" rel="noopener" class="contact-link">LinkedIn →</a>
+        </div>
+      </div>
+
+      <div class="contact-right reveal delay-1">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="fname">Name</label>
+            <input type="text" id="fname" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="company">Company &amp; Role</label>
+            <input type="text" id="company" name="company" placeholder="e.g. Acme EV, CTO" required>
+          </div>
+          <div class="form-group">
+            <label for="message">What you're working on</label>
+            <textarea id="message" name="message" placeholder="One paragraph is enough." rows="4" required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="femail">Email</label>
+            <input type="email" id="femail" name="email" placeholder="your@email.com" required>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send it →</button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <div class="form-success-icon">✦</div>
+          <div class="form-success-title">Message received.</div>
+          <p class="form-success-sub">I'll respond directly — no holding pattern.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ──────────────────────────────────────────── -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <div class="footer-logo">GB</div>
+        <p class="footer-tagline">Building India's EV future.<br>One relationship at a time.</p>
+      </div>
+      <div class="footer-right">
+        <div class="footer-name">Girish Bhambhani</div>
+        <div class="footer-role">CBO, Vecmocon Technologies &nbsp;·&nbsp; Bengaluru, India</div>
+        <div class="footer-links">
+          <a href="mailto:girish@vecmocon.com">girish@vecmocon.com</a>
+          <a href="https://linkedin.com/in/girishbhambhani" target="_blank" rel="noopener">LinkedIn →</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Girish Bhambhani</span>
+      <span class="footer-divider">·</span>
+      <span>Vecmocon Technologies</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ── Chat Zone (Dual Widget) ─────────────────────────── -->
+<div class="chat-zone" id="chatZone">
+  <div class="chat-launchers" id="chatLaunchers">
+    <button class="chat-launcher chat-launcher--proposal" id="launchProposal">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+        <polyline points="14 2 14 8 20 8"/>
+      </svg>
+      Get Proposal
+    </button>
+    <button class="chat-launcher chat-launcher--qa" id="launchQA">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+      </svg>
+      Ask me anything
+    </button>
+  </div>
+</div>
+
+<!-- Q&A Panel -->
+<div class="chat-panel-wrap" id="qaPanelWrap">
+  <div class="chat-panel" id="chatPanel" role="dialog" aria-label="Chat with Girish's AI">
+    <div class="chat-header">
+      <div class="chat-avatar">GB</div>
+      <div class="chat-header-info">
+        <div class="chat-name">Girish's AI</div>
+        <div class="chat-status"><span class="status-dot"></span>Online</div>
+      </div>
+      <button class="chat-close" id="qaClose" aria-label="Close chat">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="chat-message chat-message--bot">
+        <p>Hi — I'm Girish's AI. Tell me what you're working on.</p>
+        <p>I can answer questions about Girish, Vecmocon, or how to collaborate.</p>
+        <p>What's on your mind?</p>
+      </div>
+    </div>
+    <div class="chat-input-area">
+      <input type="text" id="chatInput" class="chat-input" placeholder="Type your message…" autocomplete="off">
+      <button class="chat-send" id="chatSend" aria-label="Send message">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="22" y1="2" x2="11" y2="13"/>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Proposal Panel -->
+<div class="chat-panel-wrap" id="proposalPanelWrap">
+  <div class="chat-panel chat-panel--proposal" id="proposalPanel" role="dialog" aria-label="Get a Proposal">
+    <div class="proposal-progress">
+      <div class="proposal-progress-bar" id="proposalProgressBar"></div>
+    </div>
+    <div class="chat-header chat-header--proposal">
+      <div class="chat-avatar chat-avatar--teal">GP</div>
+      <div class="chat-header-info">
+        <div class="chat-name">Get a Proposal</div>
+        <div class="proposal-step-label" id="proposalStepLabel">Step 1 of 6</div>
+      </div>
+      <button class="chat-close" id="proposalClose" aria-label="Close proposal">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="chat-messages" id="proposalMessages"></div>
+    <div class="chat-input-area">
+      <input type="text" id="proposalInput" class="chat-input" placeholder="Type your answer…" autocomplete="off">
+      <button class="chat-send" id="proposalSend" aria-label="Send answer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="22" y1="2" x2="11" y2="13"/>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ── JavaScript ──────────────────────────────────────── -->
+<script>
+  // ── Nav scroll effect ──────────────────────────────────
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive: true });
+
+  // ── Mobile menu ────────────────────────────────────────
+  const hamburger   = document.getElementById('hamburger');
+  const mobileMenu  = document.getElementById('mobileMenu');
+
+  hamburger.addEventListener('click', () => {
+    const isOpen = mobileMenu.classList.toggle('open');
+    hamburger.classList.toggle('open', isOpen);
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  });
+
+  function closeMobileMenu() {
+    mobileMenu.classList.remove('open');
+    hamburger.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  // ── Intersection Observer: scroll reveals ──────────────
+  const revealEls = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('revealed');
+        revealObserver.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  revealEls.forEach(el => revealObserver.observe(el));
+
+  // ── Counter animation ──────────────────────────────────
+  function animateCounter(el, target, duration = 1400) {
+    const start = performance.now();
+    function step(now) {
+      const progress = Math.min((now - start) / duration, 1);
+      // Ease-out cubic
+      const eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = Math.round(eased * target);
+      if (progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  const counterEls = document.querySelectorAll('.stat-number[data-count]');
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        animateCounter(e.target, parseInt(e.target.dataset.count));
+        counterObserver.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.5 });
+  counterEls.forEach(el => counterObserver.observe(el));
+
+  // ── Contact form ───────────────────────────────────────
+  const contactForm   = document.getElementById('contactForm');
+  const formSuccess   = document.getElementById('formSuccess');
+
+  contactForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = contactForm.querySelector('button[type="submit"]');
+    btn.textContent = 'Sending…';
+    btn.disabled = true;
+    // Simulate a short delay before showing success
+    await new Promise(r => setTimeout(r, 800));
+    contactForm.style.display = 'none';
+    formSuccess.classList.add('visible');
+  });
+
+  // ── Chat Zone — Dual Widget System ────────────────────────
+  const chatLaunchers     = document.getElementById('chatLaunchers');
+  const launchQA          = document.getElementById('launchQA');
+  const launchProposal    = document.getElementById('launchProposal');
+  const qaPanelWrap       = document.getElementById('qaPanelWrap');
+  const proposalPanelWrap = document.getElementById('proposalPanelWrap');
+  const qaClose           = document.getElementById('qaClose');
+  const proposalClose     = document.getElementById('proposalClose');
+
+  // ── Shared helpers ─────────────────────────────────────────
+  function appendMsg(container, text, role) {
+    const div = document.createElement('div');
+    div.className = `chat-message chat-message--${role}`;
+    text.split('\n').filter(Boolean).forEach(line => {
+      const p = document.createElement('p');
+      p.textContent = line;
+      div.appendChild(p);
+    });
+    container.appendChild(div);
+    container.scrollTop = container.scrollHeight;
+    return div;
+  }
+
+  function showTypingIn(container) {
+    const div = document.createElement('div');
+    div.className = 'chat-message chat-message--bot chat-typing';
+    div.innerHTML = '<span></span><span></span><span></span>';
+    container.appendChild(div);
+    container.scrollTop = container.scrollHeight;
+    return div;
+  }
+
+  // ── Q&A Widget ─────────────────────────────────────────────
+  const chatMessages = document.getElementById('chatMessages');
+  const chatInput    = document.getElementById('chatInput');
+  const chatSend     = document.getElementById('chatSend');
+  let chatHistory    = [];
+
+  function openQA() {
+    chatLaunchers.classList.add('hidden');
+    qaPanelWrap.classList.add('open');
+    setTimeout(() => chatInput.focus(), 300);
+  }
+  function closeQA() {
+    qaPanelWrap.classList.remove('open');
+    chatLaunchers.classList.remove('hidden');
+  }
+
+  launchQA.addEventListener('click', openQA);
+  qaClose.addEventListener('click', closeQA);
+  chatInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); handleQASend(); }
+  });
+  chatSend.addEventListener('click', handleQASend);
+
+  async function handleQASend() {
+    const text = chatInput.value.trim();
+    if (!text) return;
+    chatInput.value = '';
+    chatSend.disabled = true;
+    appendMsg(chatMessages, text, 'user');
+    chatHistory.push({ role: 'user', content: text });
+    const typing = showTypingIn(chatMessages);
+    try {
+      const res = await fetch('/api/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ message: text, history: chatHistory })
+      });
+      typing.remove();
+      if (res.ok) {
+        const data = await res.json();
+        const reply = data.reply || 'Something went wrong — please try again.';
+        appendMsg(chatMessages, reply, 'bot');
+        chatHistory.push({ role: 'assistant', content: reply });
+      } else {
+        appendMsg(chatMessages, "I'm not quite connected yet — drop a note at girish@vecmocon.com.", 'bot');
+      }
+    } catch {
+      typing.remove();
+      appendMsg(chatMessages, "I'm not quite connected yet — drop a note at girish@vecmocon.com.", 'bot');
+    }
+    chatSend.disabled = false;
+    chatInput.focus();
+  }
+
+  // ── Proposal Widget ────────────────────────────────────────
+  const proposalMessages    = document.getElementById('proposalMessages');
+  const proposalInput       = document.getElementById('proposalInput');
+  const proposalSend        = document.getElementById('proposalSend');
+  const proposalProgressBar = document.getElementById('proposalProgressBar');
+  const proposalStepLabel   = document.getElementById('proposalStepLabel');
+  let proposalHistory       = [];
+  let proposalStarted       = false;
+  let proposalDone          = false;
+
+  function updateProgress(step) {
+    proposalProgressBar.style.width = Math.round((step / 6) * 100) + '%';
+    proposalStepLabel.textContent = `Step ${step} of 6`;
+  }
+
+  function openProposal() {
+    chatLaunchers.classList.add('hidden');
+    proposalPanelWrap.classList.add('open');
+    if (!proposalStarted) {
+      proposalStarted = true;
+      setTimeout(() => sendProposalMessage("I'd like to get a proposal.", true), 400);
+    } else {
+      setTimeout(() => proposalInput.focus(), 300);
+    }
+  }
+  function closeProposal() {
+    proposalPanelWrap.classList.remove('open');
+    chatLaunchers.classList.remove('hidden');
+  }
+
+  launchProposal.addEventListener('click', openProposal);
+  proposalClose.addEventListener('click', closeProposal);
+  proposalInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); handleProposalSend(); }
+  });
+  proposalSend.addEventListener('click', handleProposalSend);
+
+  async function handleProposalSend() {
+    if (proposalDone) return;
+    const text = proposalInput.value.trim();
+    if (!text) return;
+    proposalInput.value = '';
+    await sendProposalMessage(text, false);
+  }
+
+  async function sendProposalMessage(text, isAuto) {
+    if (!isAuto) {
+      proposalSend.disabled = true;
+      appendMsg(proposalMessages, text, 'user');
+    }
+    proposalHistory.push({ role: 'user', content: text });
+    const typing = showTypingIn(proposalMessages);
+    try {
+      const res = await fetch('/api/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ message: text, history: proposalHistory })
+      });
+      typing.remove();
+      if (res.ok) {
+        const data = await res.json();
+        const reply = data.reply || 'Something went wrong — please try again.';
+        appendMsg(proposalMessages, reply, 'bot');
+        proposalHistory.push({ role: 'assistant', content: reply });
+        if (data.intake_step) updateProgress(data.intake_step);
+        if (data.intake_complete) {
+          proposalDone = true;
+          proposalInput.disabled = true;
+          proposalSend.disabled = true;
+          fetch('/api/generate-proposal', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ intake_data: data.intake_data, history: proposalHistory })
+          }).catch(() => {});
+        }
+      } else {
+        appendMsg(proposalMessages, "Something went sideways — try again or email girish@vecmocon.com.", 'bot');
+      }
+    } catch {
+      typing.remove();
+      appendMsg(proposalMessages, "Something went sideways — try again or email girish@vecmocon.com.", 'bot');
+    }
+    if (!proposalDone) {
+      proposalSend.disabled = false;
+      if (!isAuto) proposalInput.focus();
+    }
+  }
+</script>
+
+</body>
+</html>

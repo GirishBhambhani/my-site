@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 62" role="img" aria-label="Girish Bhambhani — Advisory · EV Ecosystem">
+  <title>Girish Bhambhani</title>
+  <defs>
+    <style>
+      .gb-wm { font-family: 'Syne', 'Arial Black', Arial, sans-serif; font-weight: 800; }
+      .gb-tl { font-family: 'Space Mono', 'Courier New', monospace; }
+    </style>
+  </defs>
+
+  <!-- ── Mark: three concentric diamonds ── -->
+
+  <!-- Outer ring — thin gold stroke -->
+  <path d="M31 4 L58 31 L31 58 L4 31 Z"
+        stroke="#C8922A" stroke-width="1.2" fill="none" stroke-linejoin="miter"/>
+
+  <!-- Mid ring — subtle gold fill + thin stroke -->
+  <path d="M31 15 L47 31 L31 47 L15 31 Z"
+        stroke="#C8922A" stroke-width="0.7"
+        fill="rgba(200,146,42,0.10)" stroke-linejoin="miter"/>
+
+  <!-- Inner core — solid gold -->
+  <path d="M31 23 L39 31 L31 39 L23 31 Z"
+        fill="#C8922A" stroke-linejoin="miter"/>
+
+  <!-- Centre pinpoint -->
+  <circle cx="31" cy="31" r="1.8" fill="#E4B54A"/>
+
+  <!-- ── Wordmark ── -->
+  <text x="68" y="28"
+        class="gb-wm"
+        font-size="16"
+        letter-spacing="0.18em"
+        fill="currentColor">GIRISH BHAMBHANI</text>
+
+  <!-- ── Tagline ── -->
+  <text x="69" y="47"
+        class="gb-tl"
+        font-size="8"
+        letter-spacing="0.22em"
+        fill="#C8922A">ADVISORY  ·  EV ECOSYSTEM</text>
+
+  <!-- ── Sub-rule under tagline ── -->
+  <line x1="68" y1="53" x2="192" y2="53"
+        stroke="#C8922A" stroke-width="0.5" opacity="0.45"/>
+</svg>

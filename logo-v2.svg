@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 100" role="img" aria-label="Girish Bhambhani">
+  <title>Girish Bhambhani</title>
+  <defs>
+    <style>
+      .gb-display { font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif; font-weight: 400; font-style: italic; }
+      .gb-sans    { font-family: 'Syne', 'Arial Black', Arial, sans-serif; font-weight: 800; }
+      .gb-mono    { font-family: 'Space Mono', 'Courier New', monospace; }
+    </style>
+  </defs>
+
+  <!-- ── First name — editorial serif italic ── -->
+  <text x="140" y="52"
+        text-anchor="middle"
+        class="gb-display"
+        font-size="54"
+        letter-spacing="0.08em"
+        fill="currentColor">GIRISH</text>
+
+  <!-- ── Gold divider rule ── -->
+  <line x1="28" y1="59" x2="252" y2="59"
+        stroke="#C8922A" stroke-width="0.75"/>
+
+  <!-- ── Surname — bold geometric sans ── -->
+  <text x="140" y="77"
+        text-anchor="middle"
+        class="gb-sans"
+        font-size="17"
+        letter-spacing="0.52em"
+        fill="currentColor">BHAMBHANI</text>
+
+  <!-- ── Tagline ── -->
+  <text x="140" y="93"
+        text-anchor="middle"
+        class="gb-mono"
+        font-size="7.5"
+        letter-spacing="0.18em"
+        fill="#C8922A">CBO  ·  ADVISORY  ·  EV ECOSYSTEM</text>
+
+</svg>
